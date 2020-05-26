@@ -50,4 +50,4 @@ This method attempts to interpret the file as if it was LimaCharlie Detection an
 
 ## Usage
 
-This class is used by the `OutputHandler` to interpret the output that was collected by the `OutputCollector`. The `OutputHandler` will give the filePath and toolFrom to the `StaticInterpreter` in order to get a list of actions. The `StaticInterpreter` will then attempt to interpret the file and return the list of actions that should be performed by MiDSoC based on the type of data it had just interpreted.
+This class is used by the `OutputHandler` to interpret the output that was collected by the `OutputCollector`. The `OutputHandler` will give the filePath and toolFrom to the `StaticInterpreter` in order to get a list of actions. The `StaticInterpreter` will then attempt to interpret the file and return the list of actions that should be performed by SOAR based on the type of data it had just interpreted.
